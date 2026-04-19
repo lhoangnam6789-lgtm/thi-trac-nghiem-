@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần Mềm Trắc Nghiệm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <div class="container">
+        <div class="logo-header">
+            <img src="logo-rieng.png" alt="Logo Đoàn" class="logo">
+            <img src="logo-doan.png" alt="Logo Riêng" class="logo">
+        </div>
+
+        <div id="login-screen" class="screen">
+            <h2>ĐĂNG NHẬP THÔNG TIN</h2>
+            <div class="input-group">
+                <label for="username">Họ và tên:</label>
+                <input type="text" id="username" placeholder="Nhập họ và tên của bạn">
+            </div>
+            <div class="input-group">
+                <label for="userclass">Đơn vị:</label>
+                <input type="text" id="userclass" placeholder="Nhập đơn vị">
+            </div>
+            <button onclick="startQuiz()">Bắt đầu làm bài</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class="quiz-header">
+                <h3>Thí sinh: <span id="display-name"></span></h3>
+            </div>
+            <div id="quiz-container">
+                </div>
+            <button id="submit-btn" onclick="submitQuiz()">Nộp bài</button>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>KẾT QUẢ LÀM BÀI</h2>
+            <div class="result-info">
+                <p class="userName">Họ tên: <span id="username-test"></span></p>
+                <p class="score-summary">
+                    Số câu đúng: <span id="correct-count" class="correct"></span> / <span class="total-questions"></span><br>
+                    Số câu sai: <span id="wrong-count" class="wrong"></span> / <span class="total-questions"></span>
+                </p>
+                <p class="final-score">Điểm số: <span id="score-percent"></span>%</p>
+            </div>
+    <div id="completion-status" class="completion-box">
+        <span class="check-icon">✔</span>
+        <p>HOÀN THÀNH BÀI THI</p>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
